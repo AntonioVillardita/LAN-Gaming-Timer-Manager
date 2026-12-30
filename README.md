@@ -1,9 +1,9 @@
 
-![](preview%201.png)
+![](preview1.png)
 
-![](preview%202.png)
+![](preview2.png)
 
-![](preview%203.png)
+![](preview3.png)
 
 # LAN Gaming Timer Manager
 
